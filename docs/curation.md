@@ -1,5 +1,27 @@
 # The Light We Leave On
 
+## December 2026 · Expanded sequences
+
+Each collection gains two photographs. The 97 photographs from `bffa896` stay in their original order, with the same opening and closing frames in each collection. The expanded selection contains 123 photographs across 13 collections.
+
+The stationary bicycle carrying fruit now gives way to a cyclist in motion. Two successive lightning photographs move from the city skyline to the bridge cables. In the closing collection, look for the light above the church gate and the pairs of seats facing the river.
+
+| Collection | First addition | Second addition | Total |
+|---|---|---|---:|
+| Within Reach | 04 · By the Handles | 07 · The Longest Strand | 9 |
+| The Other Side | 03 · The Opening | 07 · The Checkered Shirt | 10 |
+| Give Me a Landmark | 03 · Number Twenty-Four | 08 · Next Door to Yellow | 10 |
+| Going My Way | 03 · Up to the Attic | 05 · A Little Ahead | 9 |
+| Out in It | 03 · Low Beam | 07 · Under the Bridge | 10 |
+| Borrowed Light | 03 · Across the River | 08 · Counting to Thunder | 10 |
+| On Foot | 02 · Above the Sidewalk | 08 · Inside the White Lines | 10 |
+| Room for One | 04 · A Place in the Sun | 06 · The Middle Square | 9 |
+| A Little Way In | 04 · The Far End | 07 · A Handrail in Autumn | 11 |
+| In Passing | 05 · An Opening in the Leaves | 09 · Roof by Roof | 10 |
+| At the Water’s Edge | 03 · Three Small Suns | 05 · Front Steps | 9 |
+| Lights in the Valley | 02 · A Break in the Cloud | 04 · The Last House Out | 8 |
+| The Light We Leave On | 03 · A Light Above the Gate | 06 · Two by Two | 8 |
+
 ## December 2026 · Second edit
 
 Three pairs hold **At the Water’s Edge** together. The first share a step, the second sit at opposite ends of a boat, the last walk a few paces apart. In **Borrowed Light**, the sun that was caught between buildings turns up again in a shop window, dozens of times over.

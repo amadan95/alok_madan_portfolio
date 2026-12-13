@@ -14,8 +14,11 @@ import type {
 } from "@/lib/types";
 
 const COLLECTION_COUNT_RANGE = { minimum: 12, maximum: 13 } as const;
-const COLLECTION_IMAGE_COUNT_RANGE = { minimum: 6, maximum: 9 } as const;
-const EXHIBIT_IMAGE_COUNT_RANGE = { minimum: 96, maximum: 117 } as const;
+const COLLECTION_IMAGE_COUNT_RANGE = { minimum: 6, maximum: 11 } as const;
+const EXHIBIT_IMAGE_COUNT_RANGE = {
+  minimum: 96,
+  maximum: COLLECTION_COUNT_RANGE.maximum * COLLECTION_IMAGE_COUNT_RANGE.maximum,
+} as const;
 const INTRO_IMAGE_COUNT_RANGE = { minimum: 1, maximum: 13 } as const;
 const VARIANT_KEYS: AssetVariantKey[] = ["raw", "thumb", "rail", "hero"];
 const VARIANT_MAX_DIMENSIONS: Record<AssetVariantKey, number> = {
@@ -34,6 +37,8 @@ const SEQUENCE_ROLES: SequenceRole[] = [
   "rupture",
   "echo-1",
   "echo-2",
+  "echo-3",
+  "echo-4",
   "release",
 ];
 
