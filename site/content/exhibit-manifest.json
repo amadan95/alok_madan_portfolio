@@ -11,6 +11,7 @@
     "am-31e30eea19bf79e9",
     "am-af71b5722d858a52",
     "am-3ecd133c8fd14bbe",
+    "am-59ae29957846d4dd",
     "am-112e3f8ecf39b520",
     "am-225f74172bb04e1f",
     "am-1ccb18b7185ac456",
@@ -22,7 +23,7 @@
       "title": "Within Reach",
       "subtitle": "A bench, a wrist, two hands meeting.",
       "synopsis": "I follow the small distances between people, from a strip of yellow bench to two hands joined in a market.",
-      "essay": "I keep thinking about how little of a bench two people need. There’s room for a third person on the left. A bottle of water gets the seat. Both men have their heads down at almost the same angle, which seems to me a kind of intimacy in itself. A few streets, a few countries, a few pictures further on, I find myself looking at hands. One reaches into a shop full of clocks. Another lifts a striped cloth. A dancer turns fast enough to have several hands at once. By the time I get to the last two figures, high above the market, I can barely make out their clothes. I can see the little V their arms make where their hands meet.",
+      "essay": "I keep thinking about how little of a bench two people need. There’s room for a third person on the left. A bottle of water gets the seat. Both men have their heads down at almost the same angle, which seems to me a kind of intimacy in itself. A few streets, a few countries, a few pictures further on, I find myself looking at hands. One reaches into a shop full of clocks. Another lifts a striped cloth. Out among the rows of incense I lose a hand altogether, somewhere behind a fringe of green. A dancer turns fast enough to have several hands at once. By the time I get to the last two figures, high above the market, I can barely make out their clothes. I can see the little V their arms make where their hands meet.",
       "tags": [
         "company",
         "gestures",
@@ -32,7 +33,7 @@
       "previewPhotoIds": [
         "am-cd707567232af5cb",
         "am-3cbe8483d4976946",
-        "am-f8e305111c87a5db",
+        "am-4834526e89a23b5b",
         "am-ad21d97883bd4565",
         "am-4c1bfea89073a49d"
       ],
@@ -59,10 +60,10 @@
           "sequenceRole": "development-2"
         },
         {
-          "assetId": "am-f8e305111c87a5db",
-          "title": "Making Way",
-          "prose": "Under the tarps I can feel my shoulders turn sideways. There’s a particular courtesy to passing someone in a space this narrow.",
-          "alt": "Motion-blurred shoppers pass through a narrow market aisle beneath dark fabric awnings and beside metal shutters.",
+          "assetId": "am-4834526e89a23b5b",
+          "title": "Below the Green",
+          "prose": "I lose sight of the hand just where the work begins. All that red, and I’m waiting for a few green tips to move.",
+          "alt": "A worker in a conical hat bends between rows of red and green incense bundles.",
           "sequenceRole": "hinge"
         },
         {
@@ -92,8 +93,8 @@
       "slug": "labor-after-light",
       "title": "The Other Side",
       "subtitle": "A few inches of counter between us.",
-      "synopsis": "I came for the light spilling onto the pavement. Then I started looking for the person standing behind it.",
-      "essay": "From the pavement a food stall looks like the warmest place in the world. Step round to the side of the breakfast cart and the whole arrangement changes. There’s barely room to turn around in there. A pane of glass takes the weather for one person while the other stands outside in it. I think about that pane whenever I look at the little counter under the red lantern. A hand comes out from behind a curtain of plastic, the tips of two sticks almost touching. Here’s the part of dinner I usually miss. By the time it gets to me the hand has gone back inside. I’m glad there’s a red stool out on the pavement, in case anyone gets five minutes to sit down.",
+      "synopsis": "From the warm side of a breakfast cart to a single shoulder bent behind glass, I keep looking for the person at work.",
+      "essay": "From the pavement a food stall looks like the warmest place in the world. Step round to the side of the breakfast cart and the whole arrangement changes. There’s barely room to turn around in there. A pane of glass takes the weather for one person while the other stands outside in it. At the flower market I get close enough to see the pattern on a hat. I still couldn’t tell you who’s wearing it. I think about that pane whenever I look at the little counter under the red lantern. A hand comes out from behind a curtain of plastic, the tips of two sticks almost touching. Here’s the part of dinner I usually miss. By the time it gets to me the hand has gone back inside. Further down the road, a shoulder in a flowered shirt is just about all I can see behind a lit cart. I’m glad there’s a red stool out on the pavement, in case anyone gets five minutes to sit down.",
       "tags": [
         "work",
         "food",
@@ -103,8 +104,8 @@
       "previewPhotoIds": [
         "am-d327bba5b1a4ae04",
         "am-2586c8ae96696145",
-        "am-91bb8e31753eee9b",
-        "am-9bd193e97e1eb1bc",
+        "am-8f8de331cee336a4",
+        "am-4c910618dc576c19",
         "am-cfad3d27d48b4105"
       ],
       "images": [
@@ -137,10 +138,10 @@
           "sequenceRole": "development-3"
         },
         {
-          "assetId": "am-91bb8e31753eee9b",
-          "title": "Wrist Sizes",
-          "prose": "I start trying them on in my head. The narrow ones would catch at the knuckle. I can almost hear the loose ones slide together.",
-          "alt": "Stacks of colorful bangles and metallic bracelets catch warm highlights on a crowded display inside a dark shop.",
+          "assetId": "am-8f8de331cee336a4",
+          "title": "Flowers on the Brim",
+          "prose": "I go looking for the flowers on the hat among the bundles on the table. Down here they’re all still closed.",
+          "alt": "A vendor wearing a flowered conical hat sits among bundles of pale lotus buds in a black-and-white market scene.",
           "sequenceRole": "hinge"
         },
         {
@@ -151,10 +152,10 @@
           "sequenceRole": "echo-1"
         },
         {
-          "assetId": "am-338d5945e3f7be37",
-          "title": "Closing Time",
-          "prose": "I count the clocks behind the counter and wonder which one decides when the light goes out. The man below them keeps his head down.",
-          "alt": "A man looks down at a counter in a blue-lit wooden stall with several clocks hanging behind him.",
+          "assetId": "am-4c910618dc576c19",
+          "title": "The Bend in the Road",
+          "prose": "I can make out a shoulder, a few green leaves, the turn of the curb. One little bulb has to light the whole corner.",
+          "alt": "A vendor leans behind a glowing glass food cart beside a curving white line on a dark street.",
           "sequenceRole": "echo-2"
         },
         {
@@ -248,8 +249,8 @@
       "slug": "velocity-has-passengers",
       "title": "Going My Way",
       "subtitle": "A ride across the width of a frame.",
-      "synopsis": "I try to keep pace with a succession of strangers. For a fraction of a second we travel together.",
-      "essay": "There’s a little red light under the welcome sign in Chinatown. It’s the only one I’m worried about losing. Everything else will be here if I come back tomorrow. I like the small bargain the camera makes with a moving subject. Turn with the driver and I get to keep the outline of a face, maybe a passenger in the back. The price is the whole street behind them. Hold still for the beautiful red letters of Radio City and there goes my ride, a streak at the bottom of the frame. At the end I’ve put another rider, seen from the side this time. I can see how far forward a person has to lean to make headway in that weather.",
+      "synopsis": "I try to keep pace with a succession of strangers. A bicycle standing still is the one that gets away.",
+      "essay": "There’s a little red light under the welcome sign in Chinatown. It’s the only one I’m worried about losing. Everything else will be here if I come back tomorrow. Between two streaks of traffic I get a glimpse of a bicycle loaded with fruit. I’d like another second to see what’s for sale. I like the small bargain the camera makes with a moving subject. Turn with the driver and I get to keep the outline of a face, maybe a passenger in the back. The price is the whole street behind them. Hold still for the beautiful red letters of Radio City and there goes my ride, a streak at the bottom of the frame. At the end I’ve put another rider, seen from the side this time. I can see how far forward a person has to lean to make headway in that weather.",
       "tags": [
         "transit",
         "motion",
@@ -258,7 +259,7 @@
       "coverPhotoId": "am-31e30eea19bf79e9",
       "previewPhotoIds": [
         "am-31e30eea19bf79e9",
-        "am-fd20109a1ee55caa",
+        "am-02196792a78104e8",
         "am-68f89394b99bd531",
         "am-f79ab0aa635d2429",
         "am-ac11db52e4539a7d"
@@ -279,10 +280,10 @@
           "sequenceRole": "development-1"
         },
         {
-          "assetId": "am-fd20109a1ee55caa",
-          "title": "The Yellow Bus",
-          "prose": "My eye makes a slow climb up the green spire. By the time I look down, half the square has gone by in yellow.",
-          "alt": "A yellow bus and blurred pedestrians cross a square before old buildings and a green spire.",
+          "assetId": "am-02196792a78104e8",
+          "title": "The Bicycle That Stayed",
+          "prose": "I was following the red car. In the gap behind it I found a whole fruit stand, down to the little stool.",
+          "alt": "Red and turquoise traffic blurs past a seated vendor and a bicycle loaded with fruit under a white umbrella.",
           "sequenceRole": "development-2"
         },
         {
@@ -397,8 +398,8 @@
       "slug": "electrical-weather",
       "title": "Borrowed Light",
       "subtitle": "What takes over when the sun goes down.",
-      "synopsis": "I watch a city pass the evening from one light to another, until only a thin gold crescent is left.",
-      "essay": "The sun is low enough to get caught in traffic. I like it best at this height, when the difference between a star and a brake light is a matter of a few blocks. From higher up I can watch the change of shift. A tower goes dark against the sky. Two words come on in red above a hotel. Down at street level it takes a whole avenue of headlights to put that much color back on the pavement. Then the sky does it all at once. I’ve put the wheel at the end of the pier after the lightning because I love how small and stubborn it looks out there. One last curve of gold in the dark brings me back to the sun.",
+      "synopsis": "I watch the sun slide between buildings. By the time I find it again, it’s for sale in a little shop.",
+      "essay": "The sun is low enough to get caught in traffic. I like it best at this height, when the difference between a star and a brake light is a matter of a few blocks. From higher up I can watch the change of shift. A tower goes dark against the sky. Two words come on in red above a hotel. Down at street level it takes a whole avenue of headlights to put that much color back on the pavement. A little further on I could take a piece of the evening home in a bag. I’d have to ask the two people sitting at the edge of the light which lamp to buy. While I’m deciding, the sky lights up the whole city for free. I’ve put the wheel at the end of the pier after the lightning because I love how small and stubborn it looks out there. One last curve of gold in the dark brings me back to the sun.",
       "tags": [
         "sunset",
         "neon",
@@ -408,7 +409,7 @@
       "previewPhotoIds": [
         "am-3ecd133c8fd14bbe",
         "am-78e7825958ac7810",
-        "am-a546c31f139a70a4",
+        "am-59ae29957846d4dd",
         "am-533668952ee2b174",
         "am-33c3cccd41394550"
       ],
@@ -442,10 +443,10 @@
           "sequenceRole": "development-3"
         },
         {
-          "assetId": "am-a546c31f139a70a4",
-          "title": "A Light to Walk By",
-          "prose": "Halfway down the alley somebody is just tall enough to interrupt the reflections. I follow that small break in the light.",
-          "alt": "A small pedestrian walks through a wet narrow alley lined with colorful neon signs.",
+          "assetId": "am-59ae29957846d4dd",
+          "title": "A Little to the Left",
+          "prose": "If I were buying a lamp I’d want to know how it made a face look. These two have tried them all at once.",
+          "alt": "Two people sit beside a dense display of glowing yellow lamps in an open shop at night.",
           "sequenceRole": "hinge"
         },
         {
@@ -475,8 +476,8 @@
       "slug": "the-citys-machinery",
       "title": "On Foot",
       "subtitle": "A city measured in steps.",
-      "synopsis": "From above, the route looks simple. Down among the girders and stairwells, I need someone to show me the way.",
-      "essay": "I can trace a road right across the city with my finger. It takes about a second. At the next height down I can pick out the red roofs of minibuses, each one waiting its turn to move up a place. Closer still, there’s a choice of lanes and a thicket of arrows. I lose my way about here. What I need is a person on foot. There, between the steel triangles of the bridge, is the first one. I’ll take the stairs from here, follow the fluorescent tubes through the dark, come out among people eating and talking on the far side of a tall window. Somewhere in that stack of balconies at the end I’d like a view of the road again.",
+      "synopsis": "I follow an avenue to the horizon and a pair of rails around a bend. A stranger cuts straight across.",
+      "essay": "I can trace a road right across the city with my finger. It takes about a second. At the next height down I can pick out the red roofs of minibuses, each one waiting its turn to move up a place. At street level I find a pair of rails. For once I’m sure I know where I’m going. Then a person in a white hat steps across them and I notice the chairs on either side. You could spend all afternoon here and go about six feet. On the bridge I catch another walker between two triangles of steel. I’ll take the stairs from here, follow the fluorescent tubes through the dark, come out among people eating and talking on the far side of a tall window. Somewhere in that stack of balconies at the end I’d like a view of the road again.",
       "tags": [
         "architecture",
         "streets",
@@ -485,7 +486,7 @@
       "coverPhotoId": "am-350d6de16e359aa8",
       "previewPhotoIds": [
         "am-350d6de16e359aa8",
-        "am-3fa233c5682cd3cc",
+        "am-dbfad348318d0771",
         "am-bcac38cfa7e61f39",
         "am-3176329ae951fba7",
         "am-e663ae8ae77b510a"
@@ -506,10 +507,10 @@
           "sequenceRole": "development-1"
         },
         {
-          "assetId": "am-3fa233c5682cd3cc",
-          "title": "The Wrong Lane",
-          "prose": "At the last possible moment the white lines part company. I know the feeling of watching the right turn slip away beside me.",
-          "alt": "Curving roads, elevated rail lines, painted markings, and tall buildings overlap beneath gray sky.",
+          "assetId": "am-dbfad348318d0771",
+          "title": "The Short Way Across",
+          "prose": "I’ve been following that curve all the way to the trees. One raised heel and I’m measuring the distance between the rails instead.",
+          "alt": "A person in a conical hat steps across wet railway tracks between rows of café tables and chairs.",
           "sequenceRole": "development-2"
         },
         {
@@ -625,7 +626,7 @@
       "title": "A Little Way In",
       "subtitle": "Nine invitations to cross a threshold.",
       "synopsis": "I linger in doorways, trying to see how far the light has made it into the next room.",
-      "essay": "My favorite place in a building is often the few feet just inside the door. The glare is still in my eyes. A room looks empty until a person takes shape at the far end. Wait a little longer and even the dust between the window and the floor begins to show. I carry that feeling outside with me. Bamboo makes a roof over the path. A small gate at the end of a walk through fallen leaves gives me a reason to keep going. There’s a pleasure in the long approach, in having time to notice the flowers on a column or the bands of sun across the paving. At the last gate I’m happy to let the light go in ahead of me.",
+      "essay": "My favorite place in a building is often the few feet just inside the door. The glare is still in my eyes. A room looks empty until a person takes shape at the far end. Wait a little longer and even the dust between the window and the floor begins to show. I carry that feeling outside with me. Bamboo makes a roof over the path. I come out into a courtyard so bright I’m grateful to the monk who’s found a narrow strip of shade beside the pots. There’s a pleasure in the long approach, in having time to notice the flowers on a column or the bands of sun across the paving. At the last gate I’m happy to let the light go in ahead of me.",
       "tags": [
         "doorways",
         "gardens",
@@ -635,8 +636,8 @@
       "previewPhotoIds": [
         "am-23edf26e45ddc1ab",
         "am-dc40ce5b48c79383",
-        "am-220e3cd254232a2b",
-        "am-60469abec11a012e",
+        "am-cbae66459fc75555",
+        "am-2213e61b7e6559e1",
         "am-805d011440f41af2"
       ],
       "images": [
@@ -676,10 +677,10 @@
           "sequenceRole": "development-4"
         },
         {
-          "assetId": "am-81bb1d09c2c797de",
-          "title": "One More Gate",
-          "prose": "The path keeps getting narrower, the leaves deeper. I’d go a little further just to see what’s written on that strip of red.",
-          "alt": "Leaf-covered garden path leading beneath dense trees toward a small red gate in the distance.",
+          "assetId": "am-cbae66459fc75555",
+          "title": "The Shady Side",
+          "prose": "I’d have walked under the lanterns, down the middle. Now I see how much of the way you can go in the shade.",
+          "alt": "A monk in orange robes walks beside a row of planters beneath white hanging lanterns in a temple courtyard.",
           "sequenceRole": "hinge"
         },
         {
@@ -786,9 +787,9 @@
     {
       "slug": "water-remembers",
       "title": "At the Water’s Edge",
-      "subtitle": "Two people, twice over.",
-      "synopsis": "I sit behind two figures at the Golden Temple. Much later, beside a mountain lake, another pair comes into view.",
-      "essay": "I’m sitting behind two people sitting beside the water. There’s a whole temple lit up in front of us and I’m looking at the little piece of it that fits between their knees. In another courtyard hands go into the pool and the long red reflections break into pieces. For a while I let the water have the frame to itself. It runs over shelves of rock, thins to a white hem on black sand, settles long enough to hold a mountain upside down. The last picture has an empty bench in it, almost lost in the hillside. A little further along the bank are two walkers, one several paces ahead of the other. Under their feet the water is keeping up.",
+      "subtitle": "On a step, in a boat, along a bank.",
+      "synopsis": "I keep finding people in pairs. The distance between them grows from a sliver of gold to the length of a boat.",
+      "essay": "I’m sitting behind two people sitting beside the water. There’s a whole temple lit up in front of us and I’m looking at the little piece of it that fits between their knees. A hand goes into the pool and the long reflections break into pieces. Out on the lake I find two more people, each with a pale hat and an end of the boat to themselves. I like the stretch of water between their boat and the city. It gives them some privacy. A wave draws back from the black sand. A mountain settles upside down in a pool. By the time I find the last pair, one has walked a few paces ahead. There’s a bench back along the bank where I could wait for them to come round again.",
       "tags": [
         "reflections",
         "water",
@@ -798,7 +799,7 @@
       "previewPhotoIds": [
         "am-225f74172bb04e1f",
         "am-489978171ee43c57",
-        "am-503d31a99fd00fa9",
+        "am-7d92f21700009938",
         "am-4fe4cff56ce6a21c",
         "am-1ccb18b7185ac456"
       ],
@@ -825,10 +826,10 @@
           "sequenceRole": "development-2"
         },
         {
-          "assetId": "am-503d31a99fd00fa9",
-          "title": "The Long Descent",
-          "prose": "Up on the ridge I can pick out the beginning of a white thread. Down here it takes the whole width of the valley to unwind.",
-          "alt": "White cascades cross dark rock ledges beneath brown grass slopes and a rugged mountain ridge.",
+          "assetId": "am-7d92f21700009938",
+          "title": "Within Earshot",
+          "prose": "I wonder how quietly you can speak from one end of a boat to the other. The whole city looks out of earshot.",
+          "alt": "Two people in pale conical hats sit apart in a narrow boat below a hazy skyline of high-rises.",
           "sequenceRole": "hinge"
         },
         {

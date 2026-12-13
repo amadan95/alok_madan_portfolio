@@ -220,38 +220,38 @@
       }
     },
     {
-      "id": "am-a546c31f139a70a4",
-      "sourceChecksum": "c7509dab5c6458ebbd010adbfdd36915ed378244c17964b49c80aca9ee2703c7",
+      "id": "am-59ae29957846d4dd",
+      "sourceChecksum": "b2f8c5cb85d3dcabf34d4cccfc94c110a13b38eef75868bc0cc31b29d6206d5e",
       "variantVersion": 3,
       "width": 2400,
-      "height": 1888,
-      "aspectRatio": 1.27118644,
+      "height": 1600,
+      "aspectRatio": 1.5,
       "orientation": "landscape",
-      "averageColor": "#342d29",
+      "averageColor": "#614d3a",
       "variants": {
         "raw": {
-          "jpeg": "/_generated/raw/am-a546c31f139a70a4.jpg",
-          "webp": "/_generated/raw/am-a546c31f139a70a4.webp",
+          "jpeg": "/_generated/raw/am-59ae29957846d4dd.jpg",
+          "webp": "/_generated/raw/am-59ae29957846d4dd.webp",
           "width": 360,
-          "height": 283
+          "height": 240
         },
         "thumb": {
-          "jpeg": "/_generated/thumb/am-a546c31f139a70a4.jpg",
-          "webp": "/_generated/thumb/am-a546c31f139a70a4.webp",
+          "jpeg": "/_generated/thumb/am-59ae29957846d4dd.jpg",
+          "webp": "/_generated/thumb/am-59ae29957846d4dd.webp",
           "width": 800,
-          "height": 629
+          "height": 533
         },
         "rail": {
-          "jpeg": "/_generated/rail/am-a546c31f139a70a4.jpg",
-          "webp": "/_generated/rail/am-a546c31f139a70a4.webp",
+          "jpeg": "/_generated/rail/am-59ae29957846d4dd.jpg",
+          "webp": "/_generated/rail/am-59ae29957846d4dd.webp",
           "width": 1600,
-          "height": 1259
+          "height": 1067
         },
         "hero": {
-          "jpeg": "/_generated/hero/am-a546c31f139a70a4.jpg",
-          "webp": "/_generated/hero/am-a546c31f139a70a4.webp",
+          "jpeg": "/_generated/hero/am-59ae29957846d4dd.jpg",
+          "webp": "/_generated/hero/am-59ae29957846d4dd.webp",
           "width": 2400,
-          "height": 1888
+          "height": 1600
         }
       }
     },
@@ -621,7 +621,7 @@
       "variantVersion": 3,
       "width": 2032,
       "height": 2032,
-      "aspectRatio": 1.0,
+      "aspectRatio": 1,
       "orientation": "square",
       "averageColor": "#3b4042",
       "variants": {
@@ -652,38 +652,38 @@
       }
     },
     {
-      "id": "am-f8e305111c87a5db",
-      "sourceChecksum": "d5c9623d092b5ee826653aab640f62ddc79086e16c4f4126cc95930dfb26cde5",
+      "id": "am-4834526e89a23b5b",
+      "sourceChecksum": "26af0adf14c438c6534ea39a0eba70be7e1da850599e58870db05fa31d630130",
       "variantVersion": 3,
       "width": 2400,
-      "height": 1307,
-      "aspectRatio": 1.83626626,
+      "height": 1600,
+      "aspectRatio": 1.5,
       "orientation": "landscape",
-      "averageColor": "#222224",
+      "averageColor": "#6a332b",
       "variants": {
         "raw": {
-          "jpeg": "/_generated/raw/am-f8e305111c87a5db.jpg",
-          "webp": "/_generated/raw/am-f8e305111c87a5db.webp",
+          "jpeg": "/_generated/raw/am-4834526e89a23b5b.jpg",
+          "webp": "/_generated/raw/am-4834526e89a23b5b.webp",
           "width": 360,
-          "height": 196
+          "height": 240
         },
         "thumb": {
-          "jpeg": "/_generated/thumb/am-f8e305111c87a5db.jpg",
-          "webp": "/_generated/thumb/am-f8e305111c87a5db.webp",
+          "jpeg": "/_generated/thumb/am-4834526e89a23b5b.jpg",
+          "webp": "/_generated/thumb/am-4834526e89a23b5b.webp",
           "width": 800,
-          "height": 436
+          "height": 533
         },
         "rail": {
-          "jpeg": "/_generated/rail/am-f8e305111c87a5db.jpg",
-          "webp": "/_generated/rail/am-f8e305111c87a5db.webp",
+          "jpeg": "/_generated/rail/am-4834526e89a23b5b.jpg",
+          "webp": "/_generated/rail/am-4834526e89a23b5b.webp",
           "width": 1600,
-          "height": 871
+          "height": 1067
         },
         "hero": {
-          "jpeg": "/_generated/hero/am-f8e305111c87a5db.jpg",
-          "webp": "/_generated/hero/am-f8e305111c87a5db.webp",
+          "jpeg": "/_generated/hero/am-4834526e89a23b5b.jpg",
+          "webp": "/_generated/hero/am-4834526e89a23b5b.webp",
           "width": 2400,
-          "height": 1307
+          "height": 1600
         }
       }
     },
@@ -904,38 +904,38 @@
       }
     },
     {
-      "id": "am-503d31a99fd00fa9",
-      "sourceChecksum": "2238c19bb33e8ccec49f6f98acc2761f5dd504a994e609e2f5cc3bb41a2ffb68",
+      "id": "am-7d92f21700009938",
+      "sourceChecksum": "5b7fc423c5277f632f29da20cce4647241375673a88228c0c404f0dcac172655",
       "variantVersion": 3,
       "width": 2400,
-      "height": 1617,
-      "aspectRatio": 1.48423006,
+      "height": 886,
+      "aspectRatio": 2.70880361,
       "orientation": "landscape",
-      "averageColor": "#5d5349",
+      "averageColor": "#cdd3df",
       "variants": {
         "raw": {
-          "jpeg": "/_generated/raw/am-503d31a99fd00fa9.jpg",
-          "webp": "/_generated/raw/am-503d31a99fd00fa9.webp",
+          "jpeg": "/_generated/raw/am-7d92f21700009938.jpg",
+          "webp": "/_generated/raw/am-7d92f21700009938.webp",
           "width": 360,
-          "height": 243
+          "height": 133
         },
         "thumb": {
-          "jpeg": "/_generated/thumb/am-503d31a99fd00fa9.jpg",
-          "webp": "/_generated/thumb/am-503d31a99fd00fa9.webp",
+          "jpeg": "/_generated/thumb/am-7d92f21700009938.jpg",
+          "webp": "/_generated/thumb/am-7d92f21700009938.webp",
           "width": 800,
-          "height": 539
+          "height": 295
         },
         "rail": {
-          "jpeg": "/_generated/rail/am-503d31a99fd00fa9.jpg",
-          "webp": "/_generated/rail/am-503d31a99fd00fa9.webp",
+          "jpeg": "/_generated/rail/am-7d92f21700009938.jpg",
+          "webp": "/_generated/rail/am-7d92f21700009938.webp",
           "width": 1600,
-          "height": 1078
+          "height": 591
         },
         "hero": {
-          "jpeg": "/_generated/hero/am-503d31a99fd00fa9.jpg",
-          "webp": "/_generated/hero/am-503d31a99fd00fa9.webp",
+          "jpeg": "/_generated/hero/am-7d92f21700009938.jpg",
+          "webp": "/_generated/hero/am-7d92f21700009938.webp",
           "width": 2400,
-          "height": 1617
+          "height": 886
         }
       }
     },
@@ -1948,38 +1948,38 @@
       }
     },
     {
-      "id": "am-81bb1d09c2c797de",
-      "sourceChecksum": "8c1e8b7c7bc24ff0015bfc26c2a8d21a5969b0a03db73938ae22c0f2a2cd0204",
+      "id": "am-cbae66459fc75555",
+      "sourceChecksum": "43b2ae6e1cda9bbc2f3524cb7896a4eb9a668fed7f82e88ec6d368c89f615d4f",
       "variantVersion": 3,
-      "width": 1537,
-      "height": 2400,
-      "aspectRatio": 0.64041667,
-      "orientation": "portrait",
-      "averageColor": "#46341e",
+      "width": 2400,
+      "height": 886,
+      "aspectRatio": 2.70880361,
+      "orientation": "landscape",
+      "averageColor": "#322b24",
       "variants": {
         "raw": {
-          "jpeg": "/_generated/raw/am-81bb1d09c2c797de.jpg",
-          "webp": "/_generated/raw/am-81bb1d09c2c797de.webp",
-          "width": 231,
-          "height": 360
+          "jpeg": "/_generated/raw/am-cbae66459fc75555.jpg",
+          "webp": "/_generated/raw/am-cbae66459fc75555.webp",
+          "width": 360,
+          "height": 133
         },
         "thumb": {
-          "jpeg": "/_generated/thumb/am-81bb1d09c2c797de.jpg",
-          "webp": "/_generated/thumb/am-81bb1d09c2c797de.webp",
-          "width": 512,
-          "height": 800
+          "jpeg": "/_generated/thumb/am-cbae66459fc75555.jpg",
+          "webp": "/_generated/thumb/am-cbae66459fc75555.webp",
+          "width": 800,
+          "height": 295
         },
         "rail": {
-          "jpeg": "/_generated/rail/am-81bb1d09c2c797de.jpg",
-          "webp": "/_generated/rail/am-81bb1d09c2c797de.webp",
-          "width": 1025,
-          "height": 1600
+          "jpeg": "/_generated/rail/am-cbae66459fc75555.jpg",
+          "webp": "/_generated/rail/am-cbae66459fc75555.webp",
+          "width": 1600,
+          "height": 591
         },
         "hero": {
-          "jpeg": "/_generated/hero/am-81bb1d09c2c797de.jpg",
-          "webp": "/_generated/hero/am-81bb1d09c2c797de.webp",
-          "width": 1537,
-          "height": 2400
+          "jpeg": "/_generated/hero/am-cbae66459fc75555.jpg",
+          "webp": "/_generated/hero/am-cbae66459fc75555.webp",
+          "width": 2400,
+          "height": 886
         }
       }
     },
@@ -2241,7 +2241,7 @@
       "variantVersion": 3,
       "width": 2400,
       "height": 2400,
-      "aspectRatio": 1.0,
+      "aspectRatio": 1,
       "orientation": "square",
       "averageColor": "#2c1911",
       "variants": {
@@ -2380,72 +2380,72 @@
       }
     },
     {
-      "id": "am-338d5945e3f7be37",
-      "sourceChecksum": "f23ccfc3a1ef46d8681a7069a8ef9b48e5c27f8181f47c9b4513c4cf81e76531",
-      "variantVersion": 3,
-      "width": 2400,
-      "height": 1878,
-      "aspectRatio": 1.27795527,
-      "orientation": "landscape",
-      "averageColor": "#101518",
-      "variants": {
-        "raw": {
-          "jpeg": "/_generated/raw/am-338d5945e3f7be37.jpg",
-          "webp": "/_generated/raw/am-338d5945e3f7be37.webp",
-          "width": 360,
-          "height": 282
-        },
-        "thumb": {
-          "jpeg": "/_generated/thumb/am-338d5945e3f7be37.jpg",
-          "webp": "/_generated/thumb/am-338d5945e3f7be37.webp",
-          "width": 800,
-          "height": 626
-        },
-        "rail": {
-          "jpeg": "/_generated/rail/am-338d5945e3f7be37.jpg",
-          "webp": "/_generated/rail/am-338d5945e3f7be37.webp",
-          "width": 1600,
-          "height": 1252
-        },
-        "hero": {
-          "jpeg": "/_generated/hero/am-338d5945e3f7be37.jpg",
-          "webp": "/_generated/hero/am-338d5945e3f7be37.webp",
-          "width": 2400,
-          "height": 1878
-        }
-      }
-    },
-    {
-      "id": "am-91bb8e31753eee9b",
-      "sourceChecksum": "1f1703ca7a7fa33b90b21c7d8ebd13942f3086221061e7b62e644685fc09c0bb",
+      "id": "am-4c910618dc576c19",
+      "sourceChecksum": "95e086a96467ec1181b3c0bd28d25f6ef7f4cf71bff298dca146e346360c7eca",
       "variantVersion": 3,
       "width": 2400,
       "height": 1600,
       "aspectRatio": 1.5,
       "orientation": "landscape",
-      "averageColor": "#1a110b",
+      "averageColor": "#0a0a0a",
       "variants": {
         "raw": {
-          "jpeg": "/_generated/raw/am-91bb8e31753eee9b.jpg",
-          "webp": "/_generated/raw/am-91bb8e31753eee9b.webp",
+          "jpeg": "/_generated/raw/am-4c910618dc576c19.jpg",
+          "webp": "/_generated/raw/am-4c910618dc576c19.webp",
           "width": 360,
           "height": 240
         },
         "thumb": {
-          "jpeg": "/_generated/thumb/am-91bb8e31753eee9b.jpg",
-          "webp": "/_generated/thumb/am-91bb8e31753eee9b.webp",
+          "jpeg": "/_generated/thumb/am-4c910618dc576c19.jpg",
+          "webp": "/_generated/thumb/am-4c910618dc576c19.webp",
           "width": 800,
           "height": 533
         },
         "rail": {
-          "jpeg": "/_generated/rail/am-91bb8e31753eee9b.jpg",
-          "webp": "/_generated/rail/am-91bb8e31753eee9b.webp",
+          "jpeg": "/_generated/rail/am-4c910618dc576c19.jpg",
+          "webp": "/_generated/rail/am-4c910618dc576c19.webp",
           "width": 1600,
           "height": 1067
         },
         "hero": {
-          "jpeg": "/_generated/hero/am-91bb8e31753eee9b.jpg",
-          "webp": "/_generated/hero/am-91bb8e31753eee9b.webp",
+          "jpeg": "/_generated/hero/am-4c910618dc576c19.jpg",
+          "webp": "/_generated/hero/am-4c910618dc576c19.webp",
+          "width": 2400,
+          "height": 1600
+        }
+      }
+    },
+    {
+      "id": "am-8f8de331cee336a4",
+      "sourceChecksum": "28d675f542e4c48cc055c77d4e735726bf019e82372d643ad9632970264ca4fe",
+      "variantVersion": 3,
+      "width": 2400,
+      "height": 1600,
+      "aspectRatio": 1.5,
+      "orientation": "landscape",
+      "averageColor": "#3b3b3b",
+      "variants": {
+        "raw": {
+          "jpeg": "/_generated/raw/am-8f8de331cee336a4.jpg",
+          "webp": "/_generated/raw/am-8f8de331cee336a4.webp",
+          "width": 360,
+          "height": 240
+        },
+        "thumb": {
+          "jpeg": "/_generated/thumb/am-8f8de331cee336a4.jpg",
+          "webp": "/_generated/thumb/am-8f8de331cee336a4.webp",
+          "width": 800,
+          "height": 533
+        },
+        "rail": {
+          "jpeg": "/_generated/rail/am-8f8de331cee336a4.jpg",
+          "webp": "/_generated/rail/am-8f8de331cee336a4.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        "hero": {
+          "jpeg": "/_generated/hero/am-8f8de331cee336a4.jpg",
+          "webp": "/_generated/hero/am-8f8de331cee336a4.webp",
           "width": 2400,
           "height": 1600
         }
@@ -2956,72 +2956,72 @@
       }
     },
     {
-      "id": "am-3fa233c5682cd3cc",
-      "sourceChecksum": "d3d1a41c61051d1f189c7f95f52f7782da9c88a114df25d92720edc0b218f6d2",
+      "id": "am-dbfad348318d0771",
+      "sourceChecksum": "dd478096f4a825dacf6a46707d37c8d97e8df7c0bd0c923796cbe41a1d08eab3",
       "variantVersion": 3,
       "width": 2400,
       "height": 1600,
       "aspectRatio": 1.5,
       "orientation": "landscape",
-      "averageColor": "#65605b",
+      "averageColor": "#473c35",
       "variants": {
         "raw": {
-          "jpeg": "/_generated/raw/am-3fa233c5682cd3cc.jpg",
-          "webp": "/_generated/raw/am-3fa233c5682cd3cc.webp",
+          "jpeg": "/_generated/raw/am-dbfad348318d0771.jpg",
+          "webp": "/_generated/raw/am-dbfad348318d0771.webp",
           "width": 360,
           "height": 240
         },
         "thumb": {
-          "jpeg": "/_generated/thumb/am-3fa233c5682cd3cc.jpg",
-          "webp": "/_generated/thumb/am-3fa233c5682cd3cc.webp",
+          "jpeg": "/_generated/thumb/am-dbfad348318d0771.jpg",
+          "webp": "/_generated/thumb/am-dbfad348318d0771.webp",
           "width": 800,
           "height": 533
         },
         "rail": {
-          "jpeg": "/_generated/rail/am-3fa233c5682cd3cc.jpg",
-          "webp": "/_generated/rail/am-3fa233c5682cd3cc.webp",
+          "jpeg": "/_generated/rail/am-dbfad348318d0771.jpg",
+          "webp": "/_generated/rail/am-dbfad348318d0771.webp",
           "width": 1600,
           "height": 1067
         },
         "hero": {
-          "jpeg": "/_generated/hero/am-3fa233c5682cd3cc.jpg",
-          "webp": "/_generated/hero/am-3fa233c5682cd3cc.webp",
+          "jpeg": "/_generated/hero/am-dbfad348318d0771.jpg",
+          "webp": "/_generated/hero/am-dbfad348318d0771.webp",
           "width": 2400,
           "height": 1600
         }
       }
     },
     {
-      "id": "am-fd20109a1ee55caa",
-      "sourceChecksum": "29d072b0db0efc1cab112d60607b4311ee49fbfd6fde55760371068ed03ae65e",
+      "id": "am-02196792a78104e8",
+      "sourceChecksum": "8a232fd00bc50a705f0727ee0b30c56e0a2292a371468984e30afa3eae4eef31",
       "variantVersion": 3,
       "width": 2400,
       "height": 1600,
       "aspectRatio": 1.5,
       "orientation": "landscape",
-      "averageColor": "#93969a",
+      "averageColor": "#8b97a1",
       "variants": {
         "raw": {
-          "jpeg": "/_generated/raw/am-fd20109a1ee55caa.jpg",
-          "webp": "/_generated/raw/am-fd20109a1ee55caa.webp",
+          "jpeg": "/_generated/raw/am-02196792a78104e8.jpg",
+          "webp": "/_generated/raw/am-02196792a78104e8.webp",
           "width": 360,
           "height": 240
         },
         "thumb": {
-          "jpeg": "/_generated/thumb/am-fd20109a1ee55caa.jpg",
-          "webp": "/_generated/thumb/am-fd20109a1ee55caa.webp",
+          "jpeg": "/_generated/thumb/am-02196792a78104e8.jpg",
+          "webp": "/_generated/thumb/am-02196792a78104e8.webp",
           "width": 800,
           "height": 533
         },
         "rail": {
-          "jpeg": "/_generated/rail/am-fd20109a1ee55caa.jpg",
-          "webp": "/_generated/rail/am-fd20109a1ee55caa.webp",
+          "jpeg": "/_generated/rail/am-02196792a78104e8.jpg",
+          "webp": "/_generated/rail/am-02196792a78104e8.webp",
           "width": 1600,
           "height": 1067
         },
         "hero": {
-          "jpeg": "/_generated/hero/am-fd20109a1ee55caa.jpg",
-          "webp": "/_generated/hero/am-fd20109a1ee55caa.webp",
+          "jpeg": "/_generated/hero/am-02196792a78104e8.jpg",
+          "webp": "/_generated/hero/am-02196792a78104e8.webp",
           "width": 2400,
           "height": 1600
         }

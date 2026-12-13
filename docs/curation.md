@@ -1,6 +1,25 @@
 # The Light We Leave On
 
-## December 2026 edit
+## December 2026 · Second edit
+
+Three pairs hold **At the Water’s Edge** together. The first share a step, the second sit at opposite ends of a boat, the last walk a few paces apart. In **Borrowed Light**, the sun that was caught between buildings turns up again in a shop window, dozens of times over.
+
+Eight photographs from the Thailand and Vietnam series replace eight from `ae74054`. The other 89 photographs stay in sequence. All 13 covers and routes are unchanged. The lamp shop also appears in the opening sequence.
+
+| Collection | Set aside | Selected | Reason |
+|---|---|---|---|
+| Within Reach | Making Way | Below the Green | A hand vanishes among the incense bundles just before the dancer seems to have several. |
+| The Other Side | Wrist Sizes | Flowers on the Brim | The flowers on a vendor’s hat anticipate the florist at the end of the street. |
+| The Other Side | Closing Time | The Bend in the Road | A shoulder behind a small lit cart recalls the breakfast seller behind glass. |
+| Going My Way | The Yellow Bus | The Bicycle That Stayed | The vendor holds still while the traffic moves. In the next frame we travel with the rickshaw. |
+| Borrowed Light | A Light to Walk By | A Little to the Left | Two faces at the edge of a lamp display bring the light down to street level before the lightning. |
+| On Foot | The Wrong Lane | The Short Way Across | A pedestrian crosses the rails, breaking the line we have been following since the aerial view. |
+| A Little Way In | One More Gate | The Shady Side | A monk finds a path out of the sun between the bamboo grove and the colonnade. |
+| At the Water’s Edge | The Long Descent | Within Earshot | Two pale hats give us a measure of distance on an expanse of gray water. |
+
+The review covered the finished travel, street and print exports, with a further comparison against selected camera previews. It did not cover every RAW file or personal archive. The eight new masters preserve the exported crops and color, with a 2400-pixel long edge and no embedded camera or location metadata.
+
+## December 2026 · First edit
 
 The sequence opens with two people on a bench, moves through night work and street weather, then returns to an empty seat. The yellow doorway at 143 Mott Street appears twice, first at the edge of **Two O’s**, then on its own in the closing collection.
 
