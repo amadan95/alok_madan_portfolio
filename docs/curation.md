@@ -2,17 +2,17 @@
 
 ## December 2026 · Expanded sequences
 
-Each collection gains two photographs. The 97 photographs from `bffa896` stay in their original order, with the same opening and closing frames in each collection. The expanded selection contains 123 photographs across 13 collections.
+The expanded selection contains 123 photographs across 13 collections. Each collection has two more photographs than the 97-frame edit and keeps its opening and closing frames.
 
-The stationary bicycle carrying fruit now gives way to a cyclist in motion. Two successive lightning photographs move from the city skyline to the bridge cables. In the closing collection, look for the light above the church gate and the pairs of seats facing the river.
+Five replacements come from finished Lightroom exports. In *The Other Side*, a hand reaches above the scales. In *Give Me a Landmark*, the flowers at frame 07 (*How to Say Hello*) and a passing taxi at frame 08 make it hard to pick a meeting place that stays put. Two bicycles overlap in the snow in *Out in It*. In the closing collection, a walker passes through an arch of lights before we reach the empty park benches.
 
 | Collection | First addition | Second addition | Total |
 |---|---|---|---:|
 | Within Reach | 04 · By the Handles | 07 · The Longest Strand | 9 |
-| The Other Side | 03 · The Opening | 07 · The Checkered Shirt | 10 |
-| Give Me a Landmark | 03 · Number Twenty-Four | 08 · Next Door to Yellow | 10 |
+| The Other Side | 03 · Above the Scales | 07 · The Checkered Shirt | 10 |
+| Give Me a Landmark | 03 · Number Twenty-Four | 08 · Outside the Bridal Shop | 10 |
 | Going My Way | 03 · Up to the Attic | 05 · A Little Ahead | 9 |
-| Out in It | 03 · Low Beam | 07 · Under the Bridge | 10 |
+| Out in It | 03 · Low Beam | 07 · Two Front Wheels | 10 |
 | Borrowed Light | 03 · Across the River | 08 · Counting to Thunder | 10 |
 | On Foot | 02 · Above the Sidewalk | 08 · Inside the White Lines | 10 |
 | Room for One | 04 · A Place in the Sun | 06 · The Middle Square | 9 |
@@ -20,7 +20,7 @@ The stationary bicycle carrying fruit now gives way to a cyclist in motion. Two 
 | In Passing | 05 · An Opening in the Leaves | 09 · Roof by Roof | 10 |
 | At the Water’s Edge | 03 · Three Small Suns | 05 · Front Steps | 9 |
 | Lights in the Valley | 02 · A Break in the Cloud | 04 · The Last House Out | 8 |
-| The Light We Leave On | 03 · A Light Above the Gate | 06 · Two by Two | 8 |
+| The Light We Leave On | 03 · A Light Above the Gate | 06 · One More Block | 8 |
 
 ## December 2026 · Second edit
 
