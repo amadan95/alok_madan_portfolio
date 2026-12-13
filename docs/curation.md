@@ -1,6 +1,25 @@
 # The Light We Leave On
 
-Curatorial edit prepared October 2, 2026.
+## December 2026 edit
+
+The sequence opens with two people on a bench, moves through night work and street weather, then returns to an empty seat. The yellow doorway at 143 Mott Street appears twice, first at the edge of **Two O’s**, then on its own in the closing collection.
+
+The edit draws on the 105 photographs in revision `454ae89` and 27 alternatives from earlier GitHub branches. It retains 91 photographs and restores six from `4cc5f96`, for 97 photographs across the same 13 collection URLs. The captions use a first-person voice. Literal alt text describes the visible subject separately.
+
+| Restored photograph | Collection | Reason |
+|---|---|---|
+| Coffee in a Snowstorm | The Other Side | The customer and vendor share a few inches of glass and very different weather. |
+| One Word Left | Out in It | The snow almost erases the street before the view moves indoors. |
+| Two Words in Red | Borrowed Light | The hotel name connects the skyline to a sign at street level. |
+| A Few Paces Apart | At the Water’s Edge | Two walkers answer the two people seated at the Golden Temple. |
+| Weather on the Summit | Lights in the Valley | The white peak against black sky gives the eye a pause before the descent. |
+| Calling Distance | Lights in the Valley | Lit windows return the mountains to human scale before the stars come out. |
+
+The 14 frames set aside remain in `454ae89`. Their original titles are Voltage Corridor, Before the Windows Brighten, White Pressure, Color Between Moments, Water Over the Edge, Current Along the Quay, Land Made of Light, Skyline Dissolving, Red Transit, Curves Carry Cars, “Old Roof, New Light”, Alley Notation, A Room for Water and The Room Splinters.
+
+---
+
+The notes below describe the earlier edit prepared October 2, 2026.
 
 ## Scope
 

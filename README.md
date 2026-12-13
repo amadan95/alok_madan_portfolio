@@ -1,6 +1,6 @@
 # Alok Madan — Photography Portfolio
 
-A cinematic, static-export photography portfolio for Alok Madan. The site presents 13 collections and 105 photographs through gallery, list, archive, and raw browsing modes.
+A cinematic, static-export photography portfolio for Alok Madan. The site presents 13 collections and 97 photographs through gallery, list, archive, and raw browsing modes.
 
 ## Stack
 
@@ -63,7 +63,7 @@ npm run test:export   # Check the generated static export
 
 ## Editorial and interaction principles
 
-- Collections open directly on photograph `01 / 08`.
+- Each collection opens on its cover photograph and has six to nine images.
 - Category pages support mouse, touch, scroll, visible Previous/Next controls, and arrow-key navigation.
 - The cinematic entrance runs once per browser session and respects reduced-motion preferences.
 - Image passages remain available without hover and use literal, useful alt text separately from the poetic copy.

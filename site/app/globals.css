@@ -338,7 +338,7 @@ picture[data-image-error="true"]::after {
 
 .intro-overlay__copy {
   position: absolute;
-  inset: auto var(--page-gutter) var(--page-gutter);
+  inset: auto var(--page-gutter) calc(max(var(--page-gutter), env(safe-area-inset-bottom)) + 3rem);
   max-width: 68rem;
   margin: 0 auto;
   text-align: center;
@@ -1605,6 +1605,22 @@ picture[data-image-error="true"]::after {
 }
 
 @media (max-width: 767px) {
+  .intro-overlay__name-rail {
+    top: max(var(--page-gutter), env(safe-area-inset-top));
+    bottom: auto;
+  }
+
+  .intro-overlay__final-nav {
+    left: max(var(--page-gutter), env(safe-area-inset-left));
+    justify-content: space-between;
+    gap: 0.25rem;
+  }
+
+  .intro-overlay__final-link {
+    font-size: clamp(0.66rem, 3.2vw, 0.84rem);
+    letter-spacing: 0.12em;
+  }
+
   .intro-overlay__desktop {
     display: none;
   }
