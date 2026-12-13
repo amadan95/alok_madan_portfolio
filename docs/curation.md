@@ -1,6 +1,66 @@
 # The Light We Leave On
 
-Curatorial edit prepared October 2, 2026.
+## December 2026 · Expanded sequences
+
+The expanded selection contains 123 photographs across 13 collections. Each collection has two more photographs than the 97-frame edit and keeps its opening and closing frames.
+
+Five replacements come from finished Lightroom exports. In *The Other Side*, a hand reaches above the scales. In *Give Me a Landmark*, the flowers at frame 07 (*How to Say Hello*) and a passing taxi at frame 08 make it hard to pick a meeting place that stays put. Two bicycles overlap in the snow in *Out in It*. In the closing collection, a walker passes through an arch of lights before we reach the empty park benches.
+
+| Collection | First addition | Second addition | Total |
+|---|---|---|---:|
+| Within Reach | 04 · By the Handles | 07 · The Longest Strand | 9 |
+| The Other Side | 03 · Above the Scales | 07 · The Checkered Shirt | 10 |
+| Give Me a Landmark | 03 · Number Twenty-Four | 08 · Outside the Bridal Shop | 10 |
+| Going My Way | 03 · Up to the Attic | 05 · A Little Ahead | 9 |
+| Out in It | 03 · Low Beam | 07 · Two Front Wheels | 10 |
+| Borrowed Light | 03 · Across the River | 08 · Counting to Thunder | 10 |
+| On Foot | 02 · Above the Sidewalk | 08 · Inside the White Lines | 10 |
+| Room for One | 04 · A Place in the Sun | 06 · The Middle Square | 9 |
+| A Little Way In | 04 · The Far End | 07 · A Handrail in Autumn | 11 |
+| In Passing | 05 · An Opening in the Leaves | 09 · Roof by Roof | 10 |
+| At the Water’s Edge | 03 · Three Small Suns | 05 · Front Steps | 9 |
+| Lights in the Valley | 02 · A Break in the Cloud | 04 · The Last House Out | 8 |
+| The Light We Leave On | 03 · A Light Above the Gate | 06 · One More Block | 8 |
+
+## December 2026 · Second edit
+
+Three pairs hold **At the Water’s Edge** together. The first share a step, the second sit at opposite ends of a boat, the last walk a few paces apart. In **Borrowed Light**, the sun that was caught between buildings turns up again in a shop window, dozens of times over.
+
+Eight photographs from the Thailand and Vietnam series replace eight from `ae74054`. The other 89 photographs stay in sequence. All 13 covers and routes are unchanged. The lamp shop also appears in the opening sequence.
+
+| Collection | Set aside | Selected | Reason |
+|---|---|---|---|
+| Within Reach | Making Way | Below the Green | A hand vanishes among the incense bundles just before the dancer seems to have several. |
+| The Other Side | Wrist Sizes | Flowers on the Brim | The flowers on a vendor’s hat anticipate the florist at the end of the street. |
+| The Other Side | Closing Time | The Bend in the Road | A shoulder behind a small lit cart recalls the breakfast seller behind glass. |
+| Going My Way | The Yellow Bus | The Bicycle That Stayed | The vendor holds still while the traffic moves. In the next frame we travel with the rickshaw. |
+| Borrowed Light | A Light to Walk By | A Little to the Left | Two faces at the edge of a lamp display bring the light down to street level before the lightning. |
+| On Foot | The Wrong Lane | The Short Way Across | A pedestrian crosses the rails, breaking the line we have been following since the aerial view. |
+| A Little Way In | One More Gate | The Shady Side | A monk finds a path out of the sun between the bamboo grove and the colonnade. |
+| At the Water’s Edge | The Long Descent | Within Earshot | Two pale hats give us a measure of distance on an expanse of gray water. |
+
+The review covered the finished travel, street and print exports, with a further comparison against selected camera previews. It did not cover every RAW file or personal archive. The eight new masters preserve the exported crops and color, with a 2400-pixel long edge and no embedded camera or location metadata.
+
+## December 2026 · First edit
+
+The sequence opens with two people on a bench, moves through night work and street weather, then returns to an empty seat. The yellow doorway at 143 Mott Street appears twice, first at the edge of **Two O’s**, then on its own in the closing collection.
+
+The edit draws on the 105 photographs in revision `454ae89` and 27 alternatives from earlier GitHub branches. It retains 91 photographs and restores six from `4cc5f96`, for 97 photographs across the same 13 collection URLs. The captions use a first-person voice. Literal alt text describes the visible subject separately.
+
+| Restored photograph | Collection | Reason |
+|---|---|---|
+| Coffee in a Snowstorm | The Other Side | The customer and vendor share a few inches of glass and very different weather. |
+| One Word Left | Out in It | The snow almost erases the street before the view moves indoors. |
+| Two Words in Red | Borrowed Light | The hotel name connects the skyline to a sign at street level. |
+| A Few Paces Apart | At the Water’s Edge | Two walkers answer the two people seated at the Golden Temple. |
+| Weather on the Summit | Lights in the Valley | The white peak against black sky gives the eye a pause before the descent. |
+| Calling Distance | Lights in the Valley | Lit windows return the mountains to human scale before the stars come out. |
+
+The 14 frames set aside remain in `454ae89`. Their original titles are Voltage Corridor, Before the Windows Brighten, White Pressure, Color Between Moments, Water Over the Edge, Current Along the Quay, Land Made of Light, Skyline Dissolving, Red Transit, Curves Carry Cars, “Old Roof, New Light”, Alley Notation, A Room for Water and The Room Splinters.
+
+---
+
+The notes below describe the earlier edit prepared October 2, 2026.
 
 ## Scope
 

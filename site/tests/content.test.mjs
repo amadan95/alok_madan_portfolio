@@ -14,13 +14,16 @@ const selected = manifest.collections.flatMap((collection) => collection.images)
 const selectedIds = selected.map((image) => image.assetId);
 const selectedSet = new Set(selectedIds);
 
-test("the exhibit is the approved 13-room, 105-image selection", () => {
+test("all 13 collections have their expanded selections and 123 distinct photographs", () => {
   assert.equal(manifest.manifestVersion, 2);
-  assert.equal(manifest.collections.length, 13);
-  assert.equal(selected.length, 105);
-  assert.equal(selectedSet.size, 105);
-  assert.equal(catalog.assetCount, 105);
-  assert.equal(registry.assets.length, 105);
+  assert.deepEqual(
+    manifest.collections.map((collection) => collection.images.length),
+    [9, 10, 10, 9, 10, 10, 10, 9, 11, 10, 9, 8, 8],
+  );
+  assert.equal(selected.length, 123);
+  assert.equal(selectedSet.size, selected.length);
+  assert.equal(catalog.assetCount, selected.length);
+  assert.equal(registry.assets.length, selected.length);
   assert.deepEqual(new Set(catalog.assets.map((asset) => asset.id)), selectedSet);
   assert.deepEqual(new Set(registry.assets.map((asset) => asset.assetId)), selectedSet);
 });
@@ -35,10 +38,12 @@ test("every collection preserves authored membership and copy contracts", () => 
     "hinge",
     "echo-1",
     "echo-2",
+    "echo-3",
+    "echo-4",
     "release",
   ];
   for (const collection of manifest.collections) {
-    assert.ok(collection.images.length >= 6 && collection.images.length <= 9, collection.slug);
+    assert.ok(collection.images.length >= 8 && collection.images.length <= 11, collection.slug);
     assert.deepEqual(
       collection.images.map((image) => image.sequenceRole),
       roles.filter((role) => collection.images.some((image) => image.sequenceRole === role)),
@@ -50,7 +55,8 @@ test("every collection preserves authored membership and copy contracts", () => 
     assert.equal(collection.previewPhotoIds.length, 5, collection.slug);
     assert.equal(new Set(collection.previewPhotoIds).size, collection.previewPhotoIds.length, collection.slug);
     const roomIds = new Set(collection.images.map((image) => image.assetId));
-    assert.ok(roomIds.has(collection.coverPhotoId), collection.slug);
+    assert.equal(collection.coverPhotoId, collection.images[0].assetId, collection.slug);
+    assert.equal(collection.previewPhotoIds[0], collection.coverPhotoId, collection.slug);
     collection.previewPhotoIds.forEach((id) => assert.ok(roomIds.has(id), `${collection.slug}:${id}`));
     for (const image of collection.images) {
       assert.ok(words(image.title) >= 1 && words(image.title) <= 6, image.title);
@@ -62,7 +68,8 @@ test("every collection preserves authored membership and copy contracts", () => 
 });
 
 test("the revised editorial passages are distinct and image-specific", () => {
-  assert.equal(new Set(selected.map((image) => image.prose)).size, 105);
+  assert.equal(new Set(selected.map((image) => image.prose)).size, selected.length);
+  assert.equal(new Set(selected.map((image) => image.title)).size, selected.length);
   for (const image of selected) {
     assert.notEqual(image.prose, image.alt, image.title);
     assert.doesNotMatch(image.prose, /\b(?:photo|photograph|image) shows\b/iu, image.title);
