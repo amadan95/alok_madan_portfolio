@@ -1,12 +1,10 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import Link from "next/link";
 import gsap from "gsap";
 import type { IntroSlide, SiteMeta } from "@/lib/types";
 import { useReducedMotion } from "@/lib/client-hooks";
 import { useUIStore } from "@/lib/ui-store";
-import { sitePrimaryNavLinks } from "@/components/site-header-chrome";
 
 const slideDurationMs = 280;
 const INTRO_SESSION_KEY = "portfolio-intro-seen";
@@ -26,7 +24,6 @@ export function IntroOverlay({ slides, siteMeta, visible, activeProjectSlug }: {
   activeProjectSlug: string | null;
 }) {
   const overlayRef = useRef<HTMLDivElement | null>(null);
-  const introNavRef = useRef<HTMLAnchorElement | null>(null);
   const previousFocusRef = useRef<HTMLElement | null>(null);
   const hasDismissed = useRef(false);
   const reducedMotion = useReducedMotion();
@@ -78,7 +75,7 @@ export function IntroOverlay({ slides, siteMeta, visible, activeProjectSlug }: {
       stage.setAttribute("aria-hidden", "true");
     }
     document.body.style.overflow = "hidden";
-    window.requestAnimationFrame(() => introNavRef.current?.focus({ preventScroll: true }));
+    window.requestAnimationFrame(() => overlayRef.current?.focus({ preventScroll: true }));
     return () => {
       document.body.style.overflow = "";
       if (stage) {
@@ -144,10 +141,16 @@ export function IntroOverlay({ slides, siteMeta, visible, activeProjectSlug }: {
     return () => window.removeEventListener("wheel", onWheel);
   }, [dismiss, sequenceComplete, visible]);
 
+  useEffect(() => {
+    if (!visible || !sequenceComplete) return;
+    const timeout = window.setTimeout(() => dismiss(), 1200);
+    return () => window.clearTimeout(timeout);
+  }, [dismiss, sequenceComplete, visible]);
+
   if (!visible || activeProjectSlug || !activeSlide) return null;
 
   return (
-    <div ref={overlayRef} className="intro-overlay" data-complete={String(sequenceComplete)} data-reduced-motion={String(reducedMotion)} role="dialog" aria-modal="true" aria-label="Portfolio introduction">
+    <div ref={overlayRef} className="intro-overlay" data-complete={String(sequenceComplete)} data-reduced-motion={String(reducedMotion)} role="dialog" aria-modal="true" aria-label="Portfolio introduction" tabIndex={-1} onClick={() => dismiss()} onKeyDown={(event) => { if (event.key === "Escape" || event.key === "Enter" || event.key === " ") dismiss(); }}>
       <div className="intro-overlay__media" aria-hidden="true">
         {visibleSlides.map((index) => {
           const slide = slides[index];
@@ -161,18 +164,7 @@ export function IntroOverlay({ slides, siteMeta, visible, activeProjectSlug }: {
           );
         })}
       </div>
-      <div className="intro-overlay__copy">
-        <p className="intro-overlay__desktop">{siteMeta.introDesktop}</p>
-        <p className="intro-overlay__mobile">{siteMeta.introMobile}</p>
-      </div>
       <aside className="intro-overlay__name-rail" aria-label="Photographer"><span className="intro-overlay__name">{siteMeta.photographer}</span></aside>
-      <nav className="intro-overlay__final-nav" aria-label="Portfolio intro navigation">
-        {sitePrimaryNavLinks.map((link, index) => (
-          <Link ref={index === 0 ? introNavRef : undefined} key={link.href} href={link.href} className="intro-overlay__final-link" onClick={(event) => {
-            if (link.href === "/") { event.preventDefault(); dismiss(); }
-          }}>{link.label}</Link>
-        ))}
-      </nav>
     </div>
   );
 }
